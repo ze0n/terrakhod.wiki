@@ -27,3 +27,10 @@ Cons: we can acheive this with an already built tool like donkey car
 https://github.com/vinzeebreak/road_simulator
 
 Pros: big data sets
+
+***
+
+##Related repos
+https://github.com/udacity/self-driving-car-sim
+https://github.com/nehatambe/Self-Driving-Car-in-Unity-Environment-
+https://github.com/naokishibuya/car-behavioral-cloning 
