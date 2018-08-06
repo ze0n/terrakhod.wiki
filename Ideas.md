@@ -1,0 +1,1 @@
+- explore the posibility of using pacenote system for training like in the rally world
